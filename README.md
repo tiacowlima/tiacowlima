@@ -48,11 +48,11 @@ Mantenho o aprendizado contínuo por meio de estudos gratuitos e uso ferramentas
 
 ## 💻 Estudos e Apoio com IA (Em Evolução)
 
-* 🌲 **Cypress** — estudos práticos em testes QA (em evolução)
+* 🌲 **Cypress** — estudos práticos em testes automatizados (em evolução)
 * 🌐 **HTML / CSS / JS** — páginas simples e testes de layout
 * ⚡ **PowerShell** — apoio em scripts gerados/revisados com IA para rotinas Windows
 * 🐍 **Python** — estudos básicos e scripts simples de apoio
-* 🧠 **Lógica de programação** — aprendizado contínuo voltado à resolução de problemas
+* 🧠 **Lógica de programação voltada a IA** — aprendizado contínuo voltado à resolução de problemas
 
 ---
 
