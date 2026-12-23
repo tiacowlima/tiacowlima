@@ -85,7 +85,7 @@ A combinação entre **tecnologia e design** permite desenvolver **documentaçõ
 
 ## 📧 Conexões e Contato
 
-Se quiser trocar uma ideia sobre tecnologia, suporte, design ou parcerias, fique à vontade! (Site: https://tiagolima.neocities.org/)
+Se quiser trocar uma ideia sobre tecnologia, suporte, design ou parcerias, fique à vontade! 
 
 <p align="left">
     <a href="https://www.linkedin.com/in/tiagolima-analistati" target="_blank">
