@@ -1,6 +1,6 @@
 # Olá, seja bem-vindo(a) ao meu perfil! 👋
 
-## Sou **Tiago Lima**
+## Sou **Tiago Aparecido de Lima**
 
 **Suporte de TI & Redes | Service Desk N1/N2 | Suporte Remoto | Automação Comercial**
 
@@ -14,7 +14,7 @@ Atuação focada em **diagnóstico e resolução de incidentes**, gerenciamento 
 
 Experiência na configuração e solução de problemas de redes TCP/IP, manutenção de equipamentos e suporte a ambientes de varejo, **incluindo PDVs, computadores, impressoras térmicas KNF, balanças comerciais, scanners e leitores de mão.**
 
-Meu foco é aliar **conhecimento técnico e agilidade a um atendimento remoto totalmente focado no usuário**, solucionando problemas de forma eficiente, reduzindo o downtime e garantindo a continuidade dos serviços e operações de TI.
+Meu foco é aliar **conhecimento técnico e agilidade a um atendimento remoto focado no usuário**, solucionando problemas de forma eficiente, reduzindo o downtime e garantindo a continuidade dos serviços e operações de TI.
 
 ---
 
@@ -34,13 +34,13 @@ Mantenho o aprendizado contínuo por meio de estudos gratuitos e uso ferramentas
 
 ## ⚙️ Suporte Técnico N1/N2 & Redes Locais
 
-* ⚡ **Atuação focada na redução do tempo de inatividade (downtime) e otimização de ambientes de varejo.**
+* ⚡ **Redução do tempo de inatividade (downtime) e suporte a ambientes de varejo.**
 * 🌐 **Configuração, troubleshooting e testes de conectividade em redes TCP/IP, LAN e WLAN.**
 * 📝 **Criação de documentação técnica, base de conhecimento e materiais de apoio.**
 * 🛠️ **Crimpagem e montagem de cabos de rede RJ-45.**
 * 🎫 **Gestão do ciclo de vida de tickets/chamados (abertura, acompanhamento, documentação e encerramento).**
-* ⏱️ **Foco no cumprimento de SLAs (prazo, resposta e solução) para garantir agilidade no atendimento ao usuário.**
-* 🔧 **Manutenção de hardware e diagnóstico de incidentes em PDVs, computadores, impressoras térmicas, balanças comerciais e leitores.**
+* ⏱️ **Cumprimento de SLAs (prazo, resposta e solução) no atendimento ao usuário.**
+* 🔧 **Manutenção de hardware e diagnóstico de incidentes em PDVs, computadores, impressoras térmicas KNF, balanças comerciais, scanners e leitores de mão.**
 * 🖥️ **Suporte a sistemas operacionais Windows e Linux.**
 * 🎧 **Suporte remoto e atendimento de Service Desk N1/N2 (triagem, priorização e escalonamento).**
 
@@ -48,7 +48,7 @@ Mantenho o aprendizado contínuo por meio de estudos gratuitos e uso ferramentas
 
 ## 💻 Estudos e Apoio com IA (Em Evolução)
 
-* 🌲 **Cypress** — estudos iniciais em testes QA
+* 🌲 **Cypress** — estudos práticos em testes QA (em evolução)
 * 🌐 **HTML / CSS / JS** — páginas simples e testes de layout
 * ⚡ **PowerShell** — apoio em scripts gerados/revisados com IA para rotinas Windows
 * 🐍 **Python** — estudos básicos e scripts simples de apoio
@@ -78,14 +78,14 @@ A combinação entre **tecnologia e design** permite desenvolver **documentaçõ
 * 👂 Escuta ativa e foco nas necessidades do usuário
 * 🎯 Aprendizado contínuo e desenvolvimento profissional
 * 🧠 Inteligência emocional
-* 📌 Resolução de problemas com abordagem prática e assertiva
+* 📌 Resolução prática de problemas
 * 🤝 Colaboração e adaptabilidade
 
 ---
 
 ## 📧 Conexões e Contato
 
-Se quiser trocar uma ideia sobre tecnologia, suporte, design ou parcerias, fique à vontade!
+Se quiser trocar uma ideia sobre tecnologia, suporte, design ou parcerias, fique à vontade! (Site: https://tiagolima.neocities.org/)
 
 <p align="left">
     <a href="https://www.linkedin.com/in/tiagolima-analistati" target="_blank">
