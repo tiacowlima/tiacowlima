@@ -8,11 +8,11 @@
 
 ## 👨‍💻 Sobre Mim
 
-**Profissional de Suporte de TI e Redes com mais de 10 anos de experiência sólida em Service Desk N1/N2, atendimento remoto, manutenção de hardware, infraestrutura local e automação comercial.**
+**Profissional de Suporte de TI e Redes com mais de 10 anos de experiência prática em Service Desk N1/N2, atendimento remoto, manutenção de hardware, infraestrutura local e automação comercial.**
 
-Especialista em **diagnóstico e resolução de incidentes**, gerenciamento de **tickets/chamados** e cumprimento rigoroso de **SLAs**. 
+Atuação focada em **diagnóstico e resolução de incidentes**, gerenciamento de **tickets/chamados** e cumprimento de **SLAs**.
 
-Atuação estratégica na configuração e solução de problemas de redes TCP/IP, manutenção de equipamentos e suporte a ambientes críticos de varejo, **incluindo PDVs, computadores, impressoras térmicas KNF, balanças comerciais, scanners e leitores de mão.**.
+Experiência na configuração e solução de problemas de redes TCP/IP, manutenção de equipamentos e suporte a ambientes de varejo, **incluindo PDVs, computadores, impressoras térmicas KNF, balanças comerciais, scanners e leitores de mão.**
 
 Meu foco é aliar **conhecimento técnico e agilidade a um atendimento remoto totalmente focado no usuário**, solucionando problemas de forma eficiente, reduzindo o downtime e garantindo a continuidade dos serviços e operações de TI.
 
@@ -22,39 +22,37 @@ Meu foco é aliar **conhecimento técnico e agilidade a um atendimento remoto to
 
 Atualmente, direciono minha carreira para oportunidades em **Service Desk N1/N2, Suporte Técnico, Suporte Remoto e Infraestrutura de TI**.
 
-Estou ampliando meus conhecimentos em **programação e automação de processos**, buscando desenvolver soluções que contribuam para a otimização de rotinas e melhoria da eficiência operacional, além de aprofundar meus conhecimentos em programação.
+Mantenho o aprendizado contínuo por meio de estudos gratuitos e uso ferramentas de IA como apoio na elaboração de textos, consultas técnicas e rotinas de suporte.
 
 ---
 
 ## ✅ Objetivo
 
-**Evoluir continuamente na área de tecnologia, aprimorar meu fluxo de trabalho e transformar conhecimento técnico em soluções práticas, eficientes e escaláveis.**
+**Evoluir continuamente na área de suporte e infraestrutura de TI, aprimorar meu fluxo de trabalho e transformar conhecimento técnico em atendimento prático e confiável.**
 
 ---
 
 ## ⚙️ Suporte Técnico N1/N2 & Redes Locais
 
-* ⚡ **Atuação focada na redução do tempo de inatividade (downtime) e otimização de ambientes críticos de varejo.**
-* 🌐 **Configuração, troubleshooting e testes de conectividade em redes TCP/IP, LAN e WLAN**
+* ⚡ **Atuação focada na redução do tempo de inatividade (downtime) e otimização de ambientes de varejo.**
+* 🌐 **Configuração, troubleshooting e testes de conectividade em redes TCP/IP, LAN e WLAN.**
 * 📝 **Criação de documentação técnica, base de conhecimento e materiais de apoio.**
-* 🛠️ **Crimpagem e montagem de cabos de rede RJ-45**
+* 🛠️ **Crimpagem e montagem de cabos de rede RJ-45.**
 * 🎫 **Gestão do ciclo de vida de tickets/chamados (abertura, acompanhamento, documentação e encerramento).**
-* ⏱️ **Foco no cumprimento rigoroso de SLAs (prazo, resposta e solução), para garantir a agilidade e a excelência, no atendimento ao usuário.**
-* 🔧 **Manutenção de hardware e diagnóstico preciso de incidentes em PDVs, computadores, impressoras térmicas, balanças comerciais e leitores.**
-* 🖥️ **Suporte a sistemas operacionais Windows e Linux**
-* 🎧 **Suporte remoto e atendimento de Service Desk N1/N2 (triagem, priorização e escalonamento)**
-
+* ⏱️ **Foco no cumprimento de SLAs (prazo, resposta e solução) para garantir agilidade no atendimento ao usuário.**
+* 🔧 **Manutenção de hardware e diagnóstico de incidentes em PDVs, computadores, impressoras térmicas, balanças comerciais e leitores.**
+* 🖥️ **Suporte a sistemas operacionais Windows e Linux.**
+* 🎧 **Suporte remoto e atendimento de Service Desk N1/N2 (triagem, priorização e escalonamento).**
 
 ---
 
-## 💻 Linguagens e Automação — Em Aprendizado
+## 💻 Estudos e Apoio com IA (Em Evolução)
 
-* 🌲 **Cypress** - para teste QA Software
-* 🌐 **HTML** - criação de Landing page para teste
-* ⚡ **PowerShell** - automação e administração de ambientes Windows
-* 🐍 **Python** — automação de tarefas e otimização de rotinas
-* 🧠 **Lógica de programação** - desenvolvimento e resolução estruturada de problemas
-* 🛠️ **Automação de processos** - busca por soluções mais eficientes e escaláveis
+* 🌲 **Cypress** — estudos iniciais em testes QA
+* 🌐 **HTML / CSS / JS** — páginas simples e testes de layout
+* ⚡ **PowerShell** — apoio em scripts gerados/revisados com IA para rotinas Windows
+* 🐍 **Python** — estudos básicos e scripts simples de apoio
+* 🧠 **Lógica de programação** — aprendizado contínuo voltado à resolução de problemas
 
 ---
 
@@ -87,7 +85,7 @@ A combinação entre **tecnologia e design** permite desenvolver **documentaçõ
 
 ## 📧 Conexões e Contato
 
-Se quiser trocar uma ideia sobre tecnologia, suporte, design ou parcerias, fique à vontade! 
+Se quiser trocar uma ideia sobre tecnologia, suporte, design ou parcerias, fique à vontade!
 
 <p align="left">
     <a href="https://www.linkedin.com/in/tiagolima-analistati" target="_blank">
@@ -133,31 +131,25 @@ Se quiser trocar uma ideia sobre tecnologia, suporte, design ou parcerias, fique
 
 **"A tecnologia só cumpre seu papel quando melhora a vida das pessoas."**
 
-**"Programar não é apenas resolver problemas, mas construir soluções eficientes, intuitivas e capazes de gerar valor real."**
-
 ---
 
 ## 🧰 Projeto em destaque
 
 ### 🏆 [Help-Desk Otimizado](https://github.com/tiacowlima/Help-Dek-Otimzado)
 
-Solução desenvolvida com foco na **otimização de processos de suporte e organização das rotinas de atendimento**.
+Solução desenvolvida com foco na **organização de rotinas de atendimento e apoio ao suporte**.
 
-🔗 *(Clique no link acima, para acessar o repositório)*
+🔗 *(Clique no link acima para acessar o repositório)*
 
 ---
 
-###
-
 🔥 Gostou do meu perfil? Me siga e adicione uma ⭐ aos meus repositórios!<br>
-
-⚡ Estou sempre aberto a conexões, 🤝 parcerias e ideias inovadoras. 
-
+⚡ Estou sempre aberto a conexões, 🤝 parcerias e ideias inovadoras.  
 💬 Feedbacks e sugestões são bem-vindos, me envie uma mensagem.
 
 ---
 
-### 🤖 Linguagens e Tecnologias em aprendizagem
+### 🤖 Ambientes e Ferramentas em Estudo / Uso
 
 <p align="left">
     <img alt="Windows" title="Windows" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" />
@@ -173,7 +165,6 @@ Solução desenvolvida com foco na **otimização de processos de suporte e orga
     <img alt="Adobe Photoshop" title="Adobe Photoshop" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" />
     <img alt="Adobe Illustrator" title="Adobe Illustrator" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg" />
     <img alt="Canva" title="Canva" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />
-       
 </p>
 
 ---
@@ -181,5 +172,5 @@ Solução desenvolvida com foco na **otimização de processos de suporte e orga
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=tiacowlima&color=blueviolet&style=for-the-badge&label=Visitantes" alt="Contador de Visitas" />
   <br><br>
-  <sub>✨ Estatísticas atualizadas automaticamente via API do GitHub ✨</sub>
+  <sub>✨ Perfil atualizado — GitHub ✨</sub>
 </div>
