@@ -149,7 +149,7 @@ Solução desenvolvida com foco na **organização de rotinas de atendimento e a
 
 ---
 
-### 🤖 Ambientes e Ferramentas em Estudo 
+### 🤖 Linguagens e Tecnologias em Estudo 
 
 <p align="left">
     <img alt="Windows" title="Windows" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" />
